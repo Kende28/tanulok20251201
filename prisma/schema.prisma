@@ -14,3 +14,11 @@ datasource db {
   provider = "mysql"
   url      = env("DATABASE_URL")
 }
+
+model tanulok {
+  id Int @id @default(autoincrement())
+  nev String
+  bukott Boolean @default(false)
+  osztalypenz Int @default(0)
+  cim String? @db.LongText 
+}
